@@ -107,7 +107,7 @@
     "page": "research",
     "source_url": "https://sites.google.com/site/alessandrodinolaphd/research",
     "captured_date": "2026-12-06",
-    "source_html_sha256": "9eae16f36e92adbf5831c55af41f3b79a8566eca53969511c5a6ef4f0cfbc1d9",
+    "source_html_sha256": "60d52e258888d77fda55491a5538fc26f6cc2ebc1d10e0840e0b1e4368c6d393",
     "blocks": [
       {
         "text": "Research",
@@ -582,8 +582,8 @@
         "initially_collapsed": true
       },
       {
-        "text": "Presentations\n\nCardiff, Cornell, Tor Vergata, EUI, and at the 19th CSEF-IGIER Symposium, ESPE 2025, RES 2025, SED 2026, Barcelona Summer Forum 2025, SaM Annual Conference (Amsterdam), Albany (2025), Bristol (2025), Edinburgh (2025), Mannheim (2024, 2025), NBER SI 2026. ",
-        "source_fragment": "<section id=\"h.686759609828e2a2_115\"><div id=\"h.686759609828e2a2_110\"><p><span>Presentations</span></p></div><div id=\"h.686759609828e2a2_112\"><p><span>Cardiff, Cornell, Tor Vergata, EUI, and at the 19th CSEF-IGIER Symposium, ESPE 2025, RES 2025, SED 2026, Barcelona Summer Forum 2025, SaM Annual Conference (Amsterdam), Albany (2025), Bristol (2025), Edinburgh (2025), Mannheim (2024, 2025), NBER SI 2026. </span></p></div></section>",
+        "text": "Presentations\n\nCEPR Macroeconomics and Growth (MG) Annual Symposium 2026, Bristol Macroeconomics Network in the Southwest, Cardiff, Cornell, Tor Vergata, EUI, and at the 19th CSEF-IGIER Symposium, ESPE 2025, RES 2025, SED 2026, Barcelona Summer Forum 2025, SaM Annual Conference (Amsterdam), Albany (2025), Bristol (2025), Edinburgh (2025), Mannheim (2024, 2025), NBER SI 2026. ",
+        "source_fragment": "<section id=\"h.686759609828e2a2_115\"><div id=\"h.686759609828e2a2_110\"><p><span>Presentations</span></p></div><div id=\"h.686759609828e2a2_112\"><p><span>CEPR Macroeconomics and Growth (MG) Annual Symposium 2026, Bristol Macroeconomics Network in the Southwest, Cardiff, Cornell, Tor Vergata, EUI, and at the 19th CSEF-IGIER Symposium, ESPE 2025, RES 2025, SED 2026, Barcelona Summer Forum 2025, SaM Annual Conference (Amsterdam), Albany (2025), Bristol (2025), Edinburgh (2025), Mannheim (2024, 2025), NBER SI 2026. </span></p></div></section>",
         "links": [],
         "source_section_id": "h.686759609828e2a2_115",
         "kind": "collapsible",
@@ -865,7 +865,7 @@
     ],
     "extraction_note": null,
     "editorial_revision_date": "2026-12-06",
-    "editorial_note": "Document destinations verified on the public Google Site on 2026-12-06. See migration/CONTENT-EDITS.md for the publication history."
+    "editorial_note": "Document destinations and the Household Search presentation update verified on the public Google Site on 2026-12-06. See migration/CONTENT-EDITS.md for the publication history."
   },
   {
     "page": "teaching",

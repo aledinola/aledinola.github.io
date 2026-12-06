@@ -72,3 +72,7 @@ Published 28 link replacements on the existing Google Site. Home has three repla
 Signed-out verification matched every content link on those pages to the expected destination and label, in order, including links inside collapsed Research sections. Both the tax-evasion paper title and “Paper PDF” open `files/research/DiNolaKocharkovSchollTkhirRevision2.pdf`. The published text matched the captured content after whitespace normalization. The unresolved originals are listed in [the inventory](INVENTORY.md).
 
 Later that day, Alessandro reported that “Paper PDF” for *Taxation of Top Incomes and Tax Avoidance* opened GitHub’s repository preview. All 28 links now use the repository’s existing GitHub Pages file addresses. Each of the 19 destinations served the original PDF bytes as `application/pdf` to a signed-out visitor. The reported paper opened in Chrome’s PDF viewer. After publication, a comparison of all five public pages confirmed the original section text, link labels, and every other destination.
+
+## 6 December 2026 — Household Search presentations
+
+Added “CEPR Macroeconomics and Growth (MG) Annual Symposium 2026” and “Bristol Macroeconomics Network in the Southwest” to the Presentations list for *Household Search and the Equilibrium Gender Pay Gap*. The existing “Bristol (2025)” entry remains separate. Both additions were verified in the expanded list on the public Research page.
