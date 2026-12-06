@@ -13,7 +13,7 @@ On 6 December, signed-out requests verified all 28 published replacements. All 2
 - Home and Research include the owner-approved editorial corrections documented in `CONTENT-EDITS.md`. Teaching and Contact retain their captured wording. `page-content.json` retains content fragments and link placement; original captures remain available in Git history.
 - Research also includes the approved, published presentation update recorded in [RESEARCH-DRAFT.md](RESEARCH-DRAFT.md): four-section navigation and native collapsible groups. Its capture includes all collapsed bodies and updated section-to-local link mappings. Titles, abstracts, and coauthors are unchanged.
 - The Heterogeneous Agents Macro subpage returned no textual content blocks. It has not been assumed to contain recoverable material.
-- No website layout, index page, domain configuration, or deployment workflow has been created.
+- The draft academic site is published under `/preview/` using the existing Pages configuration.
 - The recovered documents and preserved content are imported into `aledinola/aledinola.github.io`.
 
 ## Copied documents
@@ -86,7 +86,7 @@ On 6 December, all 31 Google viewers still returned an empty document destinatio
 
 ## Profile photo
 
-The existing homepage contains one image. Its download returned HTTP 403; its exact source URL is recorded in `images.json`. No replacement photo was chosen.
+The earlier image URL returned HTTP 403. The current Google Site supplied the original 241 × 263 PNG on 6 December 2026. Its bytes are stored in `preview/assets/home-photo.png`; `images.json` records the source page, retrieval URL, byte count, and SHA-256 checksum.
 
 ## External references
 
@@ -95,4 +95,4 @@ The linked-file inventory, rather than the entire Google Drive folder, determine
 
 ## Next step
 
-Recover unresolved documents from verified originals before calling the complete site migration finished. Do not enable Pages or design a layout until Alessandro asks. Use `migration/files.json` to verify document bytes.
+Recover unresolved documents from verified originals before calling the complete site migration finished. Use `migration/files.json` to verify document bytes. Promotion of the preview to the root address requires a separate decision.

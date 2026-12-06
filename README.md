@@ -15,8 +15,8 @@ documents from this repository at `https://aledinola.github.io/files/`.
 - `migration/files.json`: source URLs, original names, sizes, and SHA-256 checksums.
 - `migration/links.csv` and `migration/links.json`: source-to-local link inventory.
 
-20 PDFs were recovered. 31 legacy Google Sites viewer links, 2 Dropbox links,
-and the homepage photo remain unresolved. See the inventory for details.
+20 PDFs and the original homepage photo were recovered. 31 legacy Google Sites
+viewer links and 2 Dropbox links remain unresolved. See the inventory for details.
 
 The live Google Site has 28 direct PDF links across Home, Research, and Teaching.
 These links open 19 distinct documents from `files/` in the visitor’s PDF viewer.
