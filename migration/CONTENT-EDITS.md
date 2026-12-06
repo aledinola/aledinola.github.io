@@ -64,3 +64,9 @@ including expansion controls, navigation, text preservation, and intended link
 destinations. See [the presentation record](RESEARCH-DRAFT.md) for details.
 The published Research capture and current link inventory were refreshed; other
 captured pages, original PDF bytes, and import provenance were preserved.
+
+## 6 December 2026 — GitHub document links
+
+Published 28 link replacements on the existing Google Site. Home has three replacements, Research has nineteen, and Teaching has six. Each opens the corresponding PDF in the public GitHub repository. Before editing, Google Sites showed no unpublished changes. Publication review listed only Home, Research, and Teaching.
+
+Signed-out verification matched every content link on those pages to the expected destination and label, in order, including links inside collapsed Research sections. Both the tax-evasion paper title and “Paper PDF” open `files/research/DiNolaKocharkovSchollTkhirRevision2.pdf`. The published text matched the captured content after whitespace normalization. The unresolved originals are listed in [the inventory](INVENTORY.md).

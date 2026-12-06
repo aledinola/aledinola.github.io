@@ -1,4 +1,10 @@
-# Migration inventory — 25 October 2026
+# Migration inventory — 6 December 2026
+
+## Documents on the live Google Site
+
+The Google Site now links to 19 distinct PDFs in the public GitHub repository. Home has 3 document links, Research has 19, and Teaching has 6. The title and “Paper PDF” for *The Aggregate Consequences of Tax Evasion* both open the same repository PDF. The collection also retains `minwage_gender.pdf` from the original import. The current Research entry for that article links to its DOI.
+
+On 6 December, signed-out requests verified all 28 published replacements. All 20 GitHub PDFs matched the recorded SHA-256 checksums. The current destinations are in `links.csv` and `links.json`. The latter retains the previous provider addresses in `original_href` for the replaced links. The original file imports are documented in `files.json`.
 
 ## Imported files
 
@@ -39,6 +45,8 @@
 
 31 links use the former Google Sites document viewer. Each returned a viewer shell without an identifiable document/download. One representative viewer refresh returned an empty destination (`rd`). These files have not been replaced by similarly named or newer files.
 Two older Dropbox links returned access denied from the connected Dropbox service.
+
+On 6 December, all 31 Google viewers still returned an empty document destination on refresh. Both original Dropbox URLs returned error pages for preview and download. The owner's Bocconi teaching archive contains files named `handout_class3.m` and `pset5_2013_solutions.pdf`, but the original links could not establish their exact versions. All 33 unresolved links remain in place.
 
 | Page | Link label | Original link | Status |
 | --- | --- | --- | --- |

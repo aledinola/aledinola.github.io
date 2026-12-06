@@ -18,6 +18,10 @@ and GitHub Pages has not been enabled. The recovered files are stored in this re
 20 PDFs were recovered. 31 legacy Google Sites viewer links, 2 Dropbox links,
 and the homepage photo remain unresolved. See the inventory for details.
 
+The live Google Site now links directly to GitHub for 28 document links across
+Home, Research, and Teaching. These links serve 19 distinct PDFs from `files/`.
+The inventory records the remaining unresolved links and their recovery status.
+
 ## Content preservation
 
 Keep the biography, research descriptions, teaching descriptions, and documents
