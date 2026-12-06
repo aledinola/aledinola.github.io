@@ -3,8 +3,8 @@
 Source documents for `aledinola.github.io`, using the existing website at
 https://sites.google.com/site/alessandrodinolaphd/ as the content source.
 
-This is the file-collection stage only. The website layout has not been created
-and GitHub Pages has not been enabled. The recovered files are stored in this repository.
+The academic website is hosted on Google Sites. GitHub Pages serves the original
+documents from this repository at `https://aledinola.github.io/files/`.
 
 - `files/cv/`: existing CV.
 - `files/research/`: exact research PDFs linked from the existing site.
@@ -18,8 +18,8 @@ and GitHub Pages has not been enabled. The recovered files are stored in this re
 20 PDFs were recovered. 31 legacy Google Sites viewer links, 2 Dropbox links,
 and the homepage photo remain unresolved. See the inventory for details.
 
-The live Google Site now links directly to GitHub for 28 document links across
-Home, Research, and Teaching. These links serve 19 distinct PDFs from `files/`.
+The live Google Site has 28 direct PDF links across Home, Research, and Teaching.
+These links open 19 distinct documents from `files/` in the visitor’s PDF viewer.
 The inventory records the remaining unresolved links and their recovery status.
 
 ## Content preservation
