@@ -2,6 +2,15 @@
   {
     "page": "home",
     "block": 1,
+    "text": "My website has moved",
+    "original_href": "https://aledinola.github.io/",
+    "url": "https://aledinola.github.io/",
+    "local_path": null,
+    "status": "external_or_navigation_link_retained"
+  },
+  {
+    "page": "home",
+    "block": 1,
     "text": " University of Birmingham",
     "original_href": "https://www.birmingham.ac.uk/schools/business/departments/economics",
     "url": "https://www.birmingham.ac.uk/schools/business/departments/economics",

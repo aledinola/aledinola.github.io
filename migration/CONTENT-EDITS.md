@@ -76,3 +76,7 @@ Later that day, Alessandro reported that “Paper PDF” for *Taxation of Top In
 ## 6 December 2026 — Household Search presentations
 
 Added “CEPR Macroeconomics and Growth (MG) Annual Symposium 2026” and “Bristol Macroeconomics Network in the Southwest” to the Presentations list for *Household Search and the Equilibrium Gender Pay Gap*. The existing “Bristol (2025)” entry remains separate. Both additions were verified in the expanded list on the public Research page.
+
+## 10 December 2026 — Website launch
+
+Published the five academic website pages at https://aledinola.github.io/. The five former preview addresses redirect to their matching pages. Signed-out checks before and after launch verified all 28 PDF placements and all 19 distinct file checksums. After verification, the original Google homepage added “My website has moved” above its welcome paragraph. The link opens the new homepage.
