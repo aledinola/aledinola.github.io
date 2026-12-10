@@ -16,8 +16,10 @@ and the original Google Site link to PDFs at `https://aledinola.github.io/files/
 - `migration/files.json`: source URLs, original names, sizes, and SHA-256 checksums.
 - `migration/links.csv` and `migration/links.json`: source-to-local link inventory.
 
-20 PDFs and the original homepage photo were recovered. 31 legacy Google Sites
-viewer links and 2 Dropbox links remain unresolved. See the inventory for details.
+The initial migration recovered 20 PDFs and the original homepage photo. The
+GitHub Teaching page also serves 17 PDFs and one MATLAB file for Bocconi Advanced
+Macroeconomics from the [course archive inventory](migration/bocconi-advanced-macroeconomics.json).
+Of the original 33 unresolved links, 15 remain unresolved on the GitHub website.
 
 The live Google Site has 28 direct PDF links across Home, Research, and Teaching.
 These links open 19 distinct documents from `files/` in the visitor’s PDF viewer.

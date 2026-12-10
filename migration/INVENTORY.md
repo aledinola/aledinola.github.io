@@ -1,5 +1,11 @@
 # Migration inventory — 6 December 2026
 
+## Bocconi materials on the GitHub Teaching page — 10 December 2026
+
+The Advanced Macroeconomics course (Fall 2011–2013) links to 17 PDFs and one MATLAB file from the owner's synced Bocconi course archive. The [file inventory](bocconi-advanced-macroeconomics.json) records each link label, former destination, archive-relative filename, last-modified time in UTC, repository path, byte count, and SHA-256 checksum. Among matching versions, the most recently modified archive file was selected. The Class 5 link uses the problem set solutions PDF named in its former Dropbox URL.
+
+These 18 replacements apply to the GitHub Teaching page. The Google Site capture and its historical link inventory below retain the original destinations. Of the 33 legacy links listed below, 15 remain unresolved on the GitHub website.
+
 ## Documents on the live Google Site
 
 The Google Site links to 19 distinct PDFs served at `https://aledinola.github.io/files/`. Home has 3 document links, Research has 19, and Teaching has 6. The title and “Paper PDF” for *The Aggregate Consequences of Tax Evasion* both open the same repository PDF. The collection also retains `minwage_gender.pdf` from the original import. The current Research entry for that article links to its DOI.
