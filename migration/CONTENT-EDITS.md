@@ -80,3 +80,5 @@ Added “CEPR Macroeconomics and Growth (MG) Annual Symposium 2026” and “Bri
 ## 10 December 2026 — Website launch
 
 Published the five academic website pages at https://aledinola.github.io/. The five former preview addresses redirect to their matching pages. Signed-out checks before and after launch verified all 28 PDF placements and all 19 distinct file checksums. After verification, the original Google homepage added “My website has moved” above its welcome paragraph. The link opens the new homepage.
+
+Enlarged the Google homepage move notice from 11 to 36 points. The published link rendered at 48 CSS pixels on desktop and 36 CSS pixels on a narrow mobile viewport.
