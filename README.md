@@ -1,34 +1,26 @@
-# Alessandro Di Nola — website migration files
+# Alessandro Di Nola’s academic website
 
-Source documents for `aledinola.github.io`, using the existing website at
-https://sites.google.com/site/alessandrodinolaphd/ as the content source.
+This repository contains the HTML, stylesheet, and downloads for Alessandro Di Nola’s [official academic website](https://aledinola.github.io/). The [former Google Site](https://sites.google.com/site/alessandrodinolaphd/) is retired. Its homepage directs visitors here through the “My website has moved” link.
 
-The academic website is published at https://aledinola.github.io/. Each former
-`/preview/` page redirects to its production address. Both the GitHub website
-and the original Google Site link to PDFs at `https://aledinola.github.io/files/`.
+## Where to make changes
 
-- `files/cv/`: existing CV.
-- `files/research/`: exact research PDFs linked from the existing site.
-- `files/teaching/`: retrieved syllabi and teaching evaluation PDF.
-- `content/`: captured source text and source fragments, including owner-approved
-  editorial corrections recorded in `migration/CONTENT-EDITS.md`.
-- `migration/INVENTORY.md`: results and unresolved links.
-- `migration/files.json`: source URLs, original names, sizes, and SHA-256 checksums.
-- `migration/links.csv` and `migration/links.json`: source-to-local link inventory.
+| To update | Edit |
+| --- | --- |
+| Biography, profile links, and news | [Home](index.html) |
+| Papers, abstracts, and presentations | [Research](research/index.html) |
+| Courses and teaching materials | [Teaching](teaching/index.html) and the [Heterogeneous Agents Macro subpage](teaching/heterogeneous-agents-macro/index.html) |
+| Contact details | [Contact](contact/index.html) |
+| Site-wide styling or homepage portrait | [Stylesheet](assets/site.css) or [portrait](assets/home-photo.png) |
+| Downloadable documents and course files | [CV](files/cv/), [research](files/research/), or [teaching](files/teaching/) |
 
-The initial migration recovered 20 PDFs and the original homepage photo. The
-GitHub Teaching page also serves 17 PDFs and one MATLAB file for Bocconi Advanced
-Macroeconomics from the [course archive inventory](migration/bocconi-advanced-macroeconomics.json).
-Of the original 33 unresolved links, 15 remain unresolved on the GitHub website.
+Edit the relevant HTML directly. When adding a download, place the supplied file in the appropriate directory and link it from the page. Preserve existing public file addresses so links in papers, emails, and bookmarks continue to work. The five [preview redirects](preview/) forward older bookmarks to the corresponding published pages.
 
-The live Google Site has 28 direct PDF links across Home, Research, and Teaching.
-These links open 19 distinct documents from `files/` in the visitor’s PDF viewer.
-The inventory records the remaining unresolved links and their recovery status.
+## Publishing
 
-## Content preservation
+GitHub Pages publishes from the root of `main`. Pull the latest changes with `git pull --ff-only`, check the edited pages and their links, then commit and push to `origin/main`. After the Pages deployment completes, check the affected URLs on the official website. See the [repository instructions](AGENTS.md) for the local checkout and synchronization workflow.
 
-Keep the biography, research descriptions, teaching descriptions, and documents
-unchanged unless Alessandro explicitly requests an edit. The existing Google Sites
-website is the authoritative source; record approved editorial changes separately.
-Do not update facts from chat history or other sources during the layout migration.
-Preserve third-party ownership and publication terms; no blanket license is assigned.
+## Migration archive
+
+The Google Sites captures, file checksums, and source-to-local mappings are preserved in Git history. The inventory records the 15 legacy document links that were still unresolved after the Bocconi teaching materials were restored on 10 December 2026. See the [archived inventory](https://github.com/aledinola/aledinola.github.io/blob/d46a178c6db72cfeb62b84c77c8905fa559f68c5/migration/INVENTORY.md), [migration records](https://github.com/aledinola/aledinola.github.io/tree/d46a178c6db72cfeb62b84c77c8905fa559f68c5/migration), and [captured page content](https://github.com/aledinola/aledinola.github.io/tree/d46a178c6db72cfeb62b84c77c8905fa559f68c5/content).
+
+Third-party materials retain their original ownership and publication terms. This repository grants no blanket license.
