@@ -3,8 +3,9 @@
 Source documents for `aledinola.github.io`, using the existing website at
 https://sites.google.com/site/alessandrodinolaphd/ as the content source.
 
-The academic website is hosted on Google Sites. GitHub Pages serves the original
-documents from this repository at `https://aledinola.github.io/files/`.
+The academic website is published at https://aledinola.github.io/. Each former
+`/preview/` page redirects to its production address. Both the GitHub website
+and the original Google Site link to PDFs at `https://aledinola.github.io/files/`.
 
 - `files/cv/`: existing CV.
 - `files/research/`: exact research PDFs linked from the existing site.
