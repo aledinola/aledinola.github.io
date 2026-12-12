@@ -40,7 +40,7 @@ x0 = [1 1 1 1];
 %steady_state(x0,beta,theta,delta,gamma,a_ss)
 options = optimoptions('fsolve','Display','none','TolFun',1e-12);
 [x,val_eq] = fsolve(@(x) steady_state(x,beta,theta,delta,gamma,a_ss),x0,options);
-if abs(val_eq)>1.0e-10
+if max(abs(val_eq)) > 1e-10
     error('The solution you found does not satisfy the steady-state equations')
 else
     disp('ok')
@@ -247,9 +247,9 @@ k = x(2);
 n = x(3);
 y = x(4);
 
-F = [gamma-(1/c)*(1-theta)*(y/n)
-    c-y+delta*k
-    y-k^theta*(a_ss*n)^(1-theta)
+F = [gamma-(1/c)*(1-theta)*(y/n);
+    c-y+delta*k;
+    y-a_ss*k^theta*n^(1-theta);
     (1/beta)-theta*(y/k)-1+delta];
 
-end
+end %end function
